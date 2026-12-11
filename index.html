@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SouthKey Properties — Gestão de alojamento local em Albufeira</title>
+<meta name="description" content="Gestão e rentabilidade de alojamento local em Albufeira. Anúncios, reservas, hóspedes, limpeza e manutenção. Média de 4,93 em mais de 130 avaliações no Airbnb. Peça a avaliação gratuita do seu imóvel.">
+<link rel="canonical" href="https://southkeyproperties.pt/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SouthKey Properties — Gestão de alojamento local em Albufeira">
+<meta property="og:description" content="Tratamos de tudo para que a sua casa renda mais. Peça a avaliação gratuita do seu imóvel.">
+<meta property="og:url" content="https://southkeyproperties.pt/">
+<meta property="og:image" content="https://southkeyproperties.pt/cond-28.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2310242F'/%3E%3Ccircle cx='8' cy='15' r='4' fill='none' stroke='%23F2A541' stroke-width='2'/%3E%3Cpath d='M11 12l9-9M16 7l3 3M14 9l2 2' fill='none' stroke='%23F2A541' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F6F4EF;color:#10242F;font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:#10242F}a:hover{color:#0B6E6E}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0}
+img{max-width:100%}
+input,select,textarea,button{font:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
+.eyebrow{margin:0 0 10px;font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#0B6E6E}
+.h2{font-size:40px;line-height:1.1}
+.muted{font-size:14px;color:#4A5A63}
+.card{background:#fff;border:1px solid #E3DFD6;border-radius:14px}
+.btn-acc{background:#F2A541;color:#10242F;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:10px;font-size:16px;display:inline-block;border:0;cursor:pointer}
+.btn-acc:hover{color:#10242F;background:#f5b65f}
+.btn-dark{background:#10242F;color:#F6F4EF;border:0;border-radius:10px;padding:16px 24px;font-weight:600;font-size:16px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn-dark:hover{color:#fff;background:#1C3644}
+.btn-dark.sm{padding:10px 14px;font-size:14px;border-radius:8px}
+.btn-ghost{color:#F6F4EF;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:10px;font-size:16px;border:1px solid #3A5260;display:inline-block}
+.btn-ghost:hover{color:#fff;border-color:#F2A541}
+/* header */
+.site-header{background:#10242F;color:#F6F4EF;position:sticky;top:0;z-index:20}
+.site-header .wrap{padding-top:16px;padding-bottom:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#F6F4EF}
+.brand span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}
+.brand em{font-style:normal;font-weight:500;color:#B8C4CA}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px;font-size:15px}
+.nav a{color:#F6F4EF;text-decoration:none}.nav a:hover{color:#F2A541}
+.nav a.cta{background:#F2A541;color:#10242F;font-weight:600;padding:11px 18px;border-radius:8px}
+/* hero */
+.hero{position:relative;background:#10242F;color:#fff;overflow:hidden}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .shade{position:absolute;inset:0;background:rgba(16,36,47,.35)}
+.hero .wrap{position:relative;padding-top:72px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.hero-text{flex:1 1 500px;min-width:0;display:flex;flex-direction:column;gap:22px;padding-top:16px}
+.hero-text .eyebrow{color:#F2A541}
+.hero h1{font-size:54px;line-height:1.06}
+.hero-text p.lead{margin:0;font-size:19px;color:#DCE4E8;max-width:540px}
+.hero-pts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:16px}
+.hero-pts li{display:flex;gap:10px;align-items:center}
+.eval{flex:1 1 400px;min-width:0;background:#fff;color:#10242F;border-radius:18px;padding:30px;box-shadow:0 20px 48px rgba(8,18,24,.3);display:flex;flex-direction:column;gap:16px;scroll-margin-top:90px}
+.eval-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.eval-head h2{font-size:24px;line-height:1.2}
+.eval-head span{font-size:13px;font-weight:600;color:#4A5A63;white-space:nowrap}
+.bar{height:4px;background:#E3DFD6;border-radius:4px}.bar i{display:block;height:4px;border-radius:4px;background:#0B6E6E;width:50%;transition:width .3s}
+.eval form{display:contents}
+.fstep{display:flex;flex-direction:column;gap:16px}
+.fstep[hidden]{display:none}
+.fstep p{margin:0;font-size:15px;color:#4A5A63}
+.row{display:flex;flex-wrap:wrap;gap:14px}.row>label{flex:1 1 150px}
+.eval label.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.eval input[type=text],.eval input[type=tel],.eval input[type=email],.eval select{padding:13px 14px;border:1px solid #C9C3B6;border-radius:10px;background:#fff;font-weight:400;font-size:15px;width:100%}
+.eval input:focus,.eval select:focus{outline:2px solid #0B6E6E;outline-offset:1px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#4A5A63}
+.consent input{width:18px;height:18px;margin:1px 0 0;flex:0 0 auto}
+.linkbtn{background:none;border:0;color:#4A5A63;text-decoration:underline;cursor:pointer;font-size:14px;padding:2px}
+.hp{position:absolute;left:-9999px}
+/* stats */
+.stats{background:#fff;border-bottom:1px solid #E3DFD6}
+.stats .wrap{padding-top:36px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+.stat{flex:1 1 200px;display:flex;flex-direction:column;gap:2px;font-size:15px;color:#4A5A63}
+.stat .big{font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700;line-height:1.15;color:#10242F}
+section.sec{padding-top:64px;padding-bottom:32px}
+/* audience */
+.aud{display:flex;flex-wrap:wrap;gap:20px}
+.aud>div{flex:1 1 420px;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:12px}
+.aud h3{font-size:24px}.aud p{margin:0;font-size:16px}
+.aud .light{background:#fff;border:1px solid #E3DFD6}.aud .light p{color:#4A5A63}
+.aud .dark{background:#10242F;color:#F6F4EF}.aud .dark p{color:#B8C4CA}.aud .dark a{color:#F2A541}
+.aud a{font-weight:600;margin-top:6px}
+/* services */
+.grid-svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.svc{padding:24px;display:flex;flex-direction:column;gap:10px}
+.svc .ico{width:44px;height:44px;border-radius:10px;background:#FCEBCF;display:flex;align-items:center;justify-content:center}
+.svc h3{font-size:18px;margin-top:4px}.svc p{margin:0;font-size:15px;color:#4A5A63}
+/* gallery */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px}
+.sec-head p{margin:0;font-size:16px;color:#4A5A63;max-width:420px}
+/* homes */
+.homes{display:flex;flex-wrap:wrap;gap:20px}
+.home{flex:1 1 250px;overflow:hidden;display:flex;flex-direction:column}
+.home-img{position:relative;display:block;overflow:hidden;padding:0;border:0;background:#E3DFD6;cursor:zoom-in}
+.home-img img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .35s}
+.home-img:hover img{transform:scale(1.04)}
+.badge{position:absolute;right:10px;bottom:10px;background:rgba(16,36,47,.8);color:#fff;font-size:13px;font-weight:600;padding:6px 10px;border-radius:8px}
+.home-body{padding:18px 20px;display:flex;flex-direction:column;gap:4px;flex-grow:1}
+.kind{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0B6E6E}
+.home h3{font-size:18px;line-height:1.3}
+.rating{font-size:14px;font-weight:600;display:flex;align-items:center;gap:6px}
+.home-actions{margin-top:auto;padding-top:12px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.home-actions a{font-weight:600;font-size:14px}
+/* about */
+.about{overflow:hidden;display:flex;flex-wrap:wrap;border-radius:20px}
+.about>img{flex:1 1 380px;min-width:0;min-height:360px;object-fit:cover;display:block}
+.about>div{flex:1 1 460px;min-width:0;padding:44px;display:flex;flex-direction:column;gap:16px}
+.about h2{font-size:36px;line-height:1.1}.about p{margin:0;font-size:16px;color:#4A5A63}
+.about .btn-dark{align-self:flex-start;margin-top:6px;padding:14px 22px}
+/* steps */
+.steps{display:flex;flex-wrap:wrap;gap:28px}
+.step{flex:1 1 300px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #10242F;padding-top:20px}
+.step .n{font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700;color:#0B6E6E}
+.step h3{font-size:21px}.step p{margin:0;font-size:15px;color:#4A5A63}
+/* reviews */
+.reviews{display:flex;flex-wrap:wrap;gap:16px}
+.review{flex:1 1 250px;margin:0;padding:22px;display:flex;flex-direction:column;gap:14px}
+.stars{color:#E39A2D;font-size:16px;letter-spacing:2px}
+.review blockquote{margin:0;font-size:15px;line-height:1.6}
+.review figcaption{margin-top:auto;font-size:14px;color:#4A5A63;display:flex;flex-direction:column;gap:2px}
+.review figcaption strong{color:#10242F}
+/* faq */
+.faqs{display:flex;flex-direction:column;gap:10px}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;cursor:pointer;font-size:17px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary span::before{content:'+';font-size:22px;line-height:1;color:#0B6E6E}
+.faq[open] summary span::before{content:'−'}
+.faq p{margin:0;padding:0 24px 20px;font-size:15px;color:#4A5A63}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{background:#fff;border:1px solid #E3DFD6;border-radius:999px;padding:12px 20px;font-size:16px;font-weight:500}
+/* contact band */
+.band{background:#10242F;color:#F6F4EF}
+.band .wrap{padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between}
+.band h2{font-size:40px;line-height:1.1}.band p{margin:0;font-size:17px;color:#B8C4CA}
+.band .links{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:16px;padding-top:6px}.band .links a{color:#F6F4EF}
+/* footer */
+.foot{background:#0B1B23;color:#B8C4CA;font-size:14px}
+.foot .cols{padding-top:56px;padding-bottom:32px;display:flex;flex-wrap:wrap;gap:40px}
+.foot .cols>div{display:flex;flex-direction:column;gap:8px;flex:1 1 180px}
+.foot .cols>div:first-child{flex:2 1 260px}
+.foot strong{color:#F6F4EF}.foot a{color:#B8C4CA}.foot a:hover{color:#F2A541}
+.foot .name{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#F6F4EF}
+.foot .copy{padding-top:20px;padding-bottom:32px;border-top:1px solid #22394A;font-size:13px}
+/* whatsapp float */
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:999px;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,18,24,.95);display:flex;flex-direction:column}
+.lb[hidden]{display:none}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px;color:#F6F4EF}
+.lb-top strong{font-family:'Space Grotesk',sans-serif;font-size:18px;display:block}
+.lb-top small{font-size:13px;color:#B8C4CA}
+.lb-top a{color:#F2A541;font-weight:600;font-size:14px}
+.round{width:46px;height:46px;border-radius:999px;border:0;background:#F6F4EF;color:#10242F;font-size:24px;cursor:pointer;line-height:1}
+.lb-main{position:relative;flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 72px 16px}
+.lb-main img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+.lb-main .prev,.lb-main .next{position:absolute;top:50%;transform:translateY(-50%)}
+.lb-main .prev{left:14px}.lb-main .next{right:14px}
+.lb-thumbs{display:flex;gap:6px;overflow-x:auto;padding:0 20px 16px}
+.lb-thumbs button{flex:0 0 auto;width:84px;height:60px;padding:0;border-radius:6px;overflow:hidden;cursor:pointer;background:#1C3644;border:2px solid transparent;opacity:.6}
+.lb-thumbs button.on{border-color:#F2A541;opacity:1}
+.lb-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){
+ .hero h1{font-size:38px}.h2,.band h2{font-size:30px}.about h2{font-size:28px}
+ .hero .wrap{padding-top:40px;padding-bottom:56px}
+ .about>div{padding:28px}.eval{padding:22px}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:150px!important}
+ .lb-main{padding:0 8px 12px}.lb-main .prev,.lb-main .next{top:auto;bottom:24px;transform:none}
+ .nav{gap:12px;font-size:14px}
+}
+
+</style>
+</head>
+<body>
+
+<header class="site-header">
+<div class="wrap">
+<a href="#topo" class="brand"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F2A541" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M16 7l3 3M14 9l2 2"></path></svg><span>SouthKey <em>Properties</em></span></a>
+<nav class="nav" aria-label="Principal">
+<a href="#sobre">Sobre nós</a>
+<a href="#servicos">Serviços</a>
+<a href="#casas">Os nossos alojamentos</a>
+<a href="#faq">Perguntas</a>
+<a href="#contacto">Contactos</a>
+<a href="#avaliar" class="cta">Avaliar o meu imóvel</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section id="topo" class="hero">
+<svg viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+<rect width="1440" height="640" fill="#10242F"></rect>
+<rect y="250" width="1440" height="390" fill="#14303D"></rect>
+<circle cx="1060" cy="300" r="120" fill="#F2A541"></circle>
+<circle cx="1060" cy="300" r="170" fill="#F2A541" opacity="0.12"></circle>
+<circle cx="1060" cy="300" r="230" fill="#F2A541" opacity="0.06"></circle>
+<rect y="372" width="1440" height="268" fill="#0E5A66"></rect>
+<g fill="#F2A541" opacity="0.55">
+<rect x="990" y="392" width="140" height="4" rx="2"></rect>
+<rect x="1010" y="410" width="100" height="4" rx="2"></rect>
+<rect x="1030" y="428" width="60" height="3" rx="1.5"></rect>
+<rect x="1045" y="444" width="30" height="3" rx="1.5"></rect>
+</g>
+<path d="M0 470 C 180 450 320 490 520 470 C 720 450 880 492 1080 472 C 1240 456 1340 480 1440 468 L1440 640 L0 640 Z" fill="#0B4A57"></path>
+<path d="M1160 640 L1160 360 C1185 330 1230 318 1275 326 C1320 300 1385 296 1440 318 L1440 640 Z" fill="#B8693A"></path>
+<path d="M1225 640 L1225 470 C1225 430 1300 430 1300 470 L1300 640 Z" fill="#0B4A57"></path>
+<path d="M1160 360 C1185 330 1230 318 1275 326 C1320 300 1385 296 1440 318 L1440 342 C1380 324 1322 330 1280 350 C1236 342 1192 352 1160 380 Z" fill="#D98E55"></path>
+<path d="M1100 640 L1110 420 C1118 400 1150 398 1158 420 L1166 640 Z" fill="#A65E33"></path>
+<path d="M0 548 C 220 528 420 566 640 546 C 860 526 1060 562 1440 540 L1440 640 L0 640 Z" fill="#E7D3B0"></path>
+<path d="M0 578 C 260 560 520 594 780 576 C 1040 558 1240 590 1440 572 L1440 640 L0 640 Z" fill="#F0E2C6"></path>
+<g fill="none" stroke="#7FB8B5" stroke-width="2" stroke-linecap="round" opacity="0.5">
+<path d="M80 420 q 20 -8 40 0 t 40 0"></path>
+<path d="M300 440 q 20 -8 40 0 t 40 0"></path>
+<path d="M560 412 q 20 -8 40 0 t 40 0"></path>
+<path d="M760 448 q 20 -8 40 0 t 40 0"></path>
+</g>
+</svg>
+<div class="shade"></div>
+<div class="wrap">
+<div class="hero-text">
+<p class="eyebrow">SouthKey Properties</p>
+<h1>Gestão e rentabilidade de alojamento local em Albufeira</h1>
+<p class="lead">Tratamos de tudo para que a sua casa renda mais, com uma média de 4,93 em mais de 130 avaliações de hóspedes no Airbnb.</p>
+<ul class="hero-pts"><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2A541" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg><span>Equipa local em Albufeira</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2A541" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg><span>Superhost no Airbnb, com todas as casas “Favorito dos hóspedes”</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2A541" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg><span>Sem mensalidades fixas: só ganhamos quando a sua casa ganha</span></li></ul>
+</div>
+
+<div id="avaliar" class="eval">
+<div class="eval-head"><h2 id="eval-title">Descubra quanto pode render a sua casa</h2><span id="eval-step">Passo 1 de 2</span></div>
+<div class="bar"><i id="eval-bar"></i></div>
+<form name="avaliacao" method="POST" action="https://formsubmit.co/propertiessouthkey@gmail.com" id="eval-form">
+<input type="hidden" name="_subject" value="Novo pedido de avaliação — SouthKey Properties">
+<input type="hidden" name="_next" value="https://southkeyproperties.pt/obrigado.html">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<p class="hp"><label>Não preencher: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+<div class="fstep" id="step1">
+<p>Conte-nos como é a sua casa. A avaliação é gratuita e sem compromisso.</p>
+<label class="f">Localização
+<select name="localizacao"><option>Albufeira</option><option>Santa Eulália / Oura</option><option>Olhos de Água</option><option>Galé / Guia</option><option>Outra zona do Algarve</option></select></label>
+<div class="row">
+<label class="f">Quartos<select name="quartos"><option value="T0">0 (T0)</option><option value="T1">1</option><option value="T2">2</option><option value="T3">3</option><option value="T4">4</option><option value="T5+">5 ou mais</option></select></label>
+<label class="f">Casas de banho<select name="casas_de_banho"><option>1</option><option>2</option><option>3</option><option>4 ou mais</option></select></label>
+</div>
+<label class="f">Piscina<select name="piscina"><option>Sem piscina</option><option>Piscina privada</option><option>Piscina partilhada</option></select></label>
+<button type="button" class="btn-dark" id="btn-next">Continuar →</button>
+</div>
+<div class="fstep" id="step2" hidden>
+<p>Como falamos consigo? Respondemos por WhatsApp ou email com a avaliação.</p>
+<div class="row">
+<label class="f">Nome *<input type="text" name="nome" autocomplete="name" required></label>
+<label class="f">WhatsApp *<input type="tel" name="whatsapp" autocomplete="tel" required></label>
+</div>
+<label class="f">Email *<input type="email" name="email" autocomplete="email" required></label>
+<label class="f">Morada do imóvel (opcional)<input type="text" name="morada" autocomplete="street-address"></label>
+<label class="consent"><input type="checkbox" name="consentimento" value="sim" required><span>Aceito ser contactado pela SouthKey Properties sobre a avaliação do meu imóvel.</span></label>
+<button type="submit" class="btn-acc">Pedir avaliação gratuita</button>
+<button type="button" class="linkbtn" id="btn-back">← Voltar</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+
+<section class="stats"><div class="wrap"><div class="stat"><span class="big">4,93/5</span><span>média das avaliações no Airbnb</span></div><div class="stat"><span class="big">+130</span><span>avaliações de hóspedes</span></div><div class="stat"><span class="big">Superhost</span><span>estatuto no Airbnb</span></div><div class="stat"><span class="big">4 de 4</span><span>casas “Favorito dos hóspedes”</span></div></div></section>
+
+<section class="sec wrap" style="padding-top:88px">
+<h2 class="h2" style="margin-bottom:32px">Para quem é a nossa gestão</h2>
+<div class="aud">
+<div class="light"><h3>Proprietários de casas de férias</h3><p>Tem uma casa em Albufeira que passa parte do ano vazia, ou vive longe e não tem tempo para tratar de hóspedes? Nós pomo-la a render, com o cuidado que daria à sua própria casa.</p><a href="#avaliar">Avaliar a minha casa →</a></div>
+<div class="dark"><h3>Investidores</h3><p>Comprou ou vai comprar para investir? Gerimos o imóvel como um negócio, focados na ocupação, no preço por noite e nas avaliações que trazem mais reservas.</p><a href="#avaliar">Pedir uma estimativa →</a></div>
+</div>
+</section>
+
+<section id="servicos" class="sec wrap">
+<p class="eyebrow">Serviços</p>
+<h2 class="h2" style="margin-bottom:40px;max-width:720px">Gestão completa, do anúncio ao relatório</h2>
+<div class="grid-svc"><div class="card svc"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10242F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4zM12 11a3 3 0 1 0 0 6a3 3 0 1 0 0-6"></path></svg></div><h3>Preparação e fotografia</h3><p>Preparamos a casa para receber hóspedes e tratamos das fotografias do anúncio.</p></div><div class="card svc"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10242F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 9h18M7 13h6"></path></svg></div><h3>Anúncios e preços</h3><p>Criamos o anúncio no Airbnb e noutras plataformas e ajustamos os preços à época e à procura.</p></div><div class="card svc"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10242F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-12 7l-5 1 1-4a8 8 0 1 1 16-4z"></path></svg></div><h3>Reservas e apoio ao hóspede</h3><p>Respondemos aos hóspedes antes e durante a estadia, sempre com rapidez.</p></div><div class="card svc"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10242F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"></path></svg></div><h3>Check-in e check-out</h3><p>Recebemos os hóspedes e verificamos a casa à saída.</p></div><div class="card svc"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10242F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M5 21l2-10h10l2 10zM9 11V7h6v4"></path></svg></div><h3>Limpeza e lavandaria</h3><p>Limpeza profissional entre estadias e roupa de cama e banho sempre pronta.</p></div><div class="card svc"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10242F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l4 4M3 21l8-8M13 3a5 5 0 0 0 5 8l-7 7"></path></svg></div><h3>Manutenção</h3><p>Acompanhamos pequenas reparações e avisamos se algo precisar da sua atenção.</p></div><div class="card svc"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10242F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"></path></svg></div><h3>Obrigações do AL</h3><p>Tratamos da comunicação de hóspedes e das obrigações legais do alojamento local.</p></div><div class="card svc"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10242F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div><h3>Relatório ao proprietário</h3><p>Sabe sempre quanto a sua casa rendeu, com contas claras.</p></div></div>
+</section>
+
+<section class="sec wrap" style="padding-bottom:8px">
+<div class="sec-head"><h2 class="h2" style="max-width:640px">Casas cuidadas ao pormenor</h2><p>Decoração, limpeza e conforto que os hóspedes notam e que se refletem nas avaliações.</p></div>
+<div class="gal" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 210px; gap: 10px">
+<img src="mp-26.jpg" alt="Piscina privada e jardim" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; grid-column: span 2; grid-row: span 2;">
+<img src="vista-mar-14.jpg" alt="Vista sobre a piscina e o mar" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
+<img src="cond-11.jpg" alt="Quarto decorado" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
+<img src="cond-13.jpg" alt="Sala de estar" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
+<img src="mp-06.jpg" alt="Quarto principal" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
+<img src="cond-17.jpg" alt="Casa de banho" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
+<img src="cond-15.jpg" alt="Zona de refeições" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
+<img src="cond-29.jpg" alt="Jardim com zona lounge" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
+<img src="m300-10.jpg" alt="Varanda com zona de estar" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
+</div>
+</section>
+
+<section id="casas" class="sec wrap">
+<div class="sec-head"><div><p class="eyebrow">Os nossos alojamentos</p><h2 class="h2">Casas que gerimos</h2></div><p>Moradias e apartamentos em Albufeira que os proprietários já nos confiaram.</p></div>
+<div class="homes"><article class="card home">
+<button type="button" class="home-img" data-house="0" aria-label="Ver as fotos: Apartamento Albufeira Vista Mar"><img src="vista-mar-12.jpg" alt="Varanda com vista para a piscina e o mar" loading="lazy"><span class="badge">16 fotos</span></button>
+<div class="home-body">
+<span class="kind">Apartamento</span>
+<h3>Apartamento Albufeira Vista Mar</h3>
+<span class="rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#E39A2D" aria-hidden="true"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"></path></svg>4,94 · 34 avaliações</span>
+<span class="muted">Albufeira · até 4 hóspedes</span>
+<div class="home-actions"><button type="button" class="btn-dark sm" data-house="0">Ver as 16 fotos</button><a href="https://www.airbnb.pt/rooms/1152113341028261301" target="_blank" rel="noopener">Ver no Airbnb →</a></div>
+</div>
+</article><article class="card home">
+<button type="button" class="home-img" data-house="1" aria-label="Ver as fotos: Apartamento a 300 m da praia"><img src="m300-19.jpg" alt="Sala e zona de refeições do apartamento" loading="lazy"><span class="badge">25 fotos</span></button>
+<div class="home-body">
+<span class="kind">Apartamento</span>
+<h3>Apartamento a 300 m da praia</h3>
+<span class="rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#E39A2D" aria-hidden="true"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"></path></svg>4,9 · 21 avaliações</span>
+<span class="muted">Santa Eulália, Albufeira · até 6 hóspedes</span>
+<div class="home-actions"><button type="button" class="btn-dark sm" data-house="1">Ver as 25 fotos</button><a href="https://www.airbnb.pt/rooms/1598803994306594779" target="_blank" rel="noopener">Ver no Airbnb →</a></div>
+</div>
+</article><article class="card home">
+<button type="button" class="home-img" data-house="2" aria-label="Ver as fotos: Moradia com piscina privada"><img src="mp-21.jpg" alt="Sala de estar da moradia com piscina" loading="lazy"><span class="badge">30 fotos</span></button>
+<div class="home-body">
+<span class="kind">Moradia</span>
+<h3>Moradia com piscina privada</h3>
+<span class="rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#E39A2D" aria-hidden="true"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"></path></svg>4,94 · 62 avaliações</span>
+<span class="muted">Albufeira · até 7 hóspedes</span>
+<div class="home-actions"><button type="button" class="btn-dark sm" data-house="2">Ver as 30 fotos</button><a href="https://www.airbnb.pt/rooms/1070076867808441659" target="_blank" rel="noopener">Ver no Airbnb →</a></div>
+</div>
+</article><article class="card home">
+<button type="button" class="home-img" data-house="3" aria-label="Ver as fotos: Moradia individual em condomínio privado"><img src="cond-20.jpg" alt="Sala de estar da moradia em condomínio" loading="lazy"><span class="badge">29 fotos</span></button>
+<div class="home-body">
+<span class="kind">Moradia</span>
+<h3>Moradia individual em condomínio privado</h3>
+<span class="rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#E39A2D" aria-hidden="true"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"></path></svg>4,93 · 14 avaliações</span>
+<span class="muted">Albufeira · até 7 hóspedes</span>
+<div class="home-actions"><button type="button" class="btn-dark sm" data-house="3">Ver as 29 fotos</button><a href="https://www.airbnb.pt/rooms/1687895097159502460" target="_blank" rel="noopener">Ver no Airbnb →</a></div>
+</div>
+</article></div>
+</section>
+
+<section id="sobre" class="sec wrap" style="padding-bottom:64px">
+<div class="card about">
+<img src="cond-07.jpg" alt="Sala de estar aberta para o jardim, numa moradia gerida pela SouthKey" loading="lazy">
+<div>
+<p class="eyebrow" style="margin:0">Sobre nós</p>
+<h2>Uma equipa local, a cuidar de cada casa como se fosse nossa</h2>
+<p>A SouthKey Properties nasceu em Albufeira, da experiência do António como anfitrião no Airbnb. Em 3 anos de hospedagem chegou a Superhost, com uma média de 4,93 em mais de 130 avaliações.</p>
+<p>Hoje pomos essa experiência ao serviço de outros proprietários: anúncios cuidados, hóspedes bem recebidos e casas bem tratadas. Falamos português, inglês, russo e ucraniano.</p>
+<a href="#avaliar" class="btn-dark">Falar connosco</a>
+</div>
+</div>
+</section>
+
+<section id="como-funciona" class="sec wrap" style="padding-bottom:64px">
+<h2 class="h2" style="margin-bottom:40px">Como funciona</h2>
+<div class="steps"><div class="step"><span class="n">01</span><h3>Avaliamos o seu imóvel</h3><p>Peça a avaliação gratuita. Visitamos a casa e enviamos-lhe a nossa proposta.</p></div><div class="step"><span class="n">02</span><h3>Preparamos e publicamos</h3><p>Tratamos das fotografias, do anúncio e de tudo o que falta para receber hóspedes.</p></div><div class="step"><span class="n">03</span><h3>Gerimos e você recebe</h3><p>Cuidamos dos hóspedes, da limpeza e da manutenção. Você recebe os ganhos.</p></div></div>
+</section>
+
+<section class="sec wrap" style="padding-bottom:64px">
+<div class="sec-head"><h2 class="h2">O que dizem os hóspedes</h2><p style="max-width:none"><strong style="color:#10242F">4,93/5</strong> no Airbnb · mais de 130 avaliações · traduzidas para português</p></div>
+<div class="reviews"><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“De longe, o melhor espaço da Airbnb que já vi. Moderno, limpo e num ambiente tranquilo e elegante. Estava tudo perfeito, e a comunicação com o António foi perfeita!”</blockquote><figcaption><strong>Viviane, Bruxelas · julho 2026</strong><span>Moradia em condomínio privado</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“A casa está lindamente decorada, é moderna, luxuosa e totalmente equipada. Tudo parece novo e está tratado ao pormenor.”</blockquote><figcaption><strong>Shayenne · outubro 2026</strong><span>Moradia em condomínio privado</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“Este espaço é deslumbrante! Tão bem decorado, com uma atenção ao pormenor sem igual e impecavelmente limpo. A zona da piscina é perfeita e muito privada.”</blockquote><figcaption><strong>Christopher · outubro 2026</strong><span>Moradia com piscina privada</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“O António foi um anfitrião excelente e muito atencioso. Foram sem dúvida as melhores férias que já tivemos: a moradia é extraordinária e os restaurantes que ele nos recomendou eram ótimos.”</blockquote><figcaption><strong>Neil · novembro 2026</strong><span>Moradia com piscina privada</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“Estadia fantástica para uma família de seis, com espaço de sobra para todos. A casa estava impecável e as fotos não lhe fazem justiça. O António foi muito honesto, prestável e rápido a responder — um anfitrião maravilhoso.”</blockquote><figcaption><strong>Rafal · setembro 2026</strong><span>Moradia em condomínio privado</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“Adorámos a casa: puro luxo e muito bem mobilada. Foram as férias em família mais relaxantes que já tivemos.”</blockquote><figcaption><strong>Vanessa · agosto 2026</strong><span>Moradia com piscina privada</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“O espaço era muito bom, limpo, confortável e tal como descrito. O António foi um anfitrião muito simpático, disponível e, acima de tudo, muito rápido a responder às nossas mensagens.”</blockquote><figcaption><strong>Charles · agosto 2026</strong><span>Apartamento Vista Mar</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“Ficámos com a minha mulher e os nossos dois filhos pequenos e sentimo-nos logo em casa. Os quartos são de bom tamanho e fica a uma curta caminhada das lojas, dos restaurantes e da praia. O António ajudou-nos em todas as dúvidas.”</blockquote><figcaption><strong>Richmond · dezembro 2026</strong><span>Apartamento a 300 m da praia</span></figcaption></figure></div>
+</section>
+
+<section id="faq" class="sec wrap" style="padding-bottom:64px">
+<h2 class="h2" style="margin-bottom:28px">Perguntas frequentes</h2>
+<div class="faqs"><details class="card faq" open><summary>Como é calculada a taxa de gestão?<span aria-hidden="true"></span></summary><p>Trabalhamos com uma percentagem sobre os ganhos do alojamento, sem mensalidades fixas: só ganhamos quando a sua casa ganha. As condições exatas seguem na proposta que lhe enviamos.</p></details><details class="card faq"><summary>Que tipo de imóveis gerem?<span aria-hidden="true"></span></summary><p>Moradias e apartamentos em Albufeira e arredores, com ou sem piscina.</p></details><details class="card faq"><summary>Quem trata dos hóspedes, da limpeza e da manutenção?<span aria-hidden="true"></span></summary><p>Nós. Comunicação com os hóspedes, check-in, check-out, limpeza, roupa de casa e pequenas reparações ficam a nosso cargo.</p></details><details class="card faq"><summary>Onde é anunciada a minha casa?<span aria-hidden="true"></span></summary><p>No Airbnb e noutras plataformas de reservas, com fotografias, textos e preços preparados por nós.</p></details><details class="card faq"><summary>A minha casa ainda não está em alojamento local. Podem ajudar?<span aria-hidden="true"></span></summary><p>Sim. Indique-o no pedido de avaliação e explicamos os passos para começar.</p></details><details class="card faq"><summary>O que preciso para começar?<span aria-hidden="true"></span></summary><p>Basta pedir a avaliação gratuita. Depois visitamos o imóvel e combinamos consigo os detalhes da gestão.</p></details></div>
+</section>
+
+<section class="sec wrap" style="padding-top:16px;padding-bottom:64px">
+<h2 style="font-size:32px;line-height:1.1;margin-bottom:24px">Onde atuamos</h2>
+<div class="chips"><span class="chip">Albufeira</span><span class="chip">Santa Eulália</span><span class="chip">Oura</span><span class="chip">Arredores de Albufeira</span></div>
+</section>
+
+<section id="contacto" class="band">
+<div class="wrap">
+<div style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<h2>Quanto pode render a sua casa?</h2>
+<p>Peça a avaliação gratuita ou fale connosco diretamente.</p>
+<div class="links"><a href="tel:+351960474963">+351 960 474 963</a><a href="mailto:propertiessouthkey@gmail.com">propertiessouthkey@gmail.com</a></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px"><a href="#avaliar" class="btn-acc">Pedir avaliação gratuita</a><a href="https://wa.me/351960474963" class="btn-ghost" target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap cols">
+<div><span class="name">SouthKey Properties</span><span>Gestão de alojamento local</span><span>Albufeira · Algarve</span></div>
+<div><strong>Navegar</strong><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#casas">Os nossos alojamentos</a><a href="#faq">Perguntas frequentes</a></div>
+<div><strong>Contactos</strong><a href="tel:+351960474963">+351 960 474 963</a><a href="https://wa.me/351960474963" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:propertiessouthkey@gmail.com">propertiessouthkey@gmail.com</a></div>
+<div><strong>Informação legal</strong><a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener">Livro de Reclamações Eletrónico</a><a href="https://www.consumidor.gov.pt" target="_blank" rel="noopener">Resolução Alternativa de Litígios</a></div>
+</div>
+<div class="wrap copy">© 2026 SouthKey Properties</div>
+</footer>
+
+<a class="wa" href="https://wa.me/351960474963" target="_blank" rel="noopener" aria-label="Falar connosco no WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotos da casa" hidden>
+<div class="lb-top"><div><strong id="lb-name"></strong><small id="lb-count"></small></div><div style="display:flex;gap:12px;align-items:center"><a id="lb-url" href="#" target="_blank" rel="noopener">Ver no Airbnb →</a><button type="button" class="round" id="lb-close" aria-label="Fechar">×</button></div></div>
+<div class="lb-main"><img id="lb-img" src="" alt=""><button type="button" class="round prev" id="lb-prev" aria-label="Foto anterior">‹</button><button type="button" class="round next" id="lb-next" aria-label="Foto seguinte">›</button></div>
+<div class="lb-thumbs" id="lb-thumbs"></div>
+</div>
+
+<script>
+(function () {
+  // Formulário em 2 passos
+  var s1 = document.getElementById('step1'), s2 = document.getElementById('step2');
+  var title = document.getElementById('eval-title'), stepL = document.getElementById('eval-step'), bar = document.getElementById('eval-bar');
+  function go(n) {
+    s1.hidden = n !== 1; s2.hidden = n !== 2;
+    title.textContent = n === 1 ? 'Descubra quanto pode render a sua casa' : 'Como falamos consigo?';
+    stepL.textContent = 'Passo ' + n + ' de 2'; bar.style.width = n === 1 ? '50%' : '100%';
+    var f = (n === 1 ? s1 : s2).querySelector('select, input'); if (f) f.focus();
+  }
+  document.getElementById('btn-next').addEventListener('click', function () { go(2); });
+  document.getElementById('btn-back').addEventListener('click', function () { go(1); });
+
+  // Galeria de fotos
+  var HOUSES = [{"name": "Apartamento Albufeira Vista Mar", "url": "https://www.airbnb.pt/rooms/1152113341028261301", "photos": [["vista-mar-16.jpg", "Quarto"], ["vista-mar-05.jpg", "Quarto com cama king"], ["vista-mar-09.jpg", "Sala de estar"], ["vista-mar-08.jpg", "Sala e zona de refeições"], ["vista-mar-15.jpg", "Sala de estar"], ["vista-mar-03.jpg", "Cozinha equipada"], ["vista-mar-13.jpg", "Entrada do apartamento"], ["vista-mar-07.jpg", "Casa de banho"], ["vista-mar-12.jpg", "Varanda com vista para a piscina e o mar"], ["vista-mar-14.jpg", "Vista da varanda sobre a piscina e o mar"], ["vista-mar-04.jpg", "Zona da piscina com relva"], ["vista-mar-01.jpg", "Piscina do edifício com vista para o mar"], ["vista-mar-02.jpg", "Piscina à noite com vista sobre Albufeira"], ["vista-mar-10.jpg", "Corredor do edifício"], ["vista-mar-06.jpg", "Acesso exterior ao edifício"], ["vista-mar-11.jpg", "Garagem com estacionamento gratuito"]]}, {"name": "Apartamento a 300 m da praia", "url": "https://www.airbnb.pt/rooms/1598803994306594779", "photos": [["m300-19.jpg", "Sala e zona de refeições"], ["m300-01.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-18.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-07.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-06.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-08.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-25.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-24.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-03.jpg", "Quarto"], ["m300-21.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-05.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-23.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-15.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-13.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-02.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-20.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-04.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-09.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-16.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-10.jpg", "Varanda com zona de estar"], ["m300-17.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-11.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-14.jpg", "Complexo com piscina e jardins"], ["m300-12.jpg", "Piscina do complexo, vista aérea"], ["m300-22.jpg", "Vista aérea da costa de Santa Eulália"]]}, {"name": "Moradia com piscina privada", "url": "https://www.airbnb.pt/rooms/1070076867808441659", "photos": [["mp-21.jpg", "Sala de estar"], ["mp-04.jpg", "Foto — Moradia com piscina privada"], ["mp-24.jpg", "Foto — Moradia com piscina privada"], ["mp-07.jpg", "Foto — Moradia com piscina privada"], ["mp-11.jpg", "Foto — Moradia com piscina privada"], ["mp-30.jpg", "Foto — Moradia com piscina privada"], ["mp-23.jpg", "Foto — Moradia com piscina privada"], ["mp-12.jpg", "Foto — Moradia com piscina privada"], ["mp-05.jpg", "Foto — Moradia com piscina privada"], ["mp-02.jpg", "Cozinha e zona de refeições"], ["mp-15.jpg", "Foto — Moradia com piscina privada"], ["mp-06.jpg", "Quarto principal"], ["mp-03.jpg", "Foto — Moradia com piscina privada"], ["mp-14.jpg", "Foto — Moradia com piscina privada"], ["mp-13.jpg", "Foto — Moradia com piscina privada"], ["mp-22.jpg", "Foto — Moradia com piscina privada"], ["mp-29.jpg", "Foto — Moradia com piscina privada"], ["mp-01.jpg", "Foto — Moradia com piscina privada"], ["mp-17.jpg", "Foto — Moradia com piscina privada"], ["mp-28.jpg", "Foto — Moradia com piscina privada"], ["mp-25.jpg", "Foto — Moradia com piscina privada"], ["mp-18.jpg", "Foto — Moradia com piscina privada"], ["mp-09.jpg", "Foto — Moradia com piscina privada"], ["mp-16.jpg", "Foto — Moradia com piscina privada"], ["mp-26.jpg", "Piscina privada e zona exterior"], ["mp-10.jpg", "Deck da piscina"], ["mp-19.jpg", "Piscina privada"], ["mp-08.jpg", "Foto — Moradia com piscina privada"], ["mp-27.jpg", "Foto — Moradia com piscina privada"], ["mp-20.jpg", "Jardim"]]}, {"name": "Moradia individual em condomínio privado", "url": "https://www.airbnb.pt/rooms/1687895097159502460", "photos": [["cond-20.jpg", "Foto — Moradia em condomínio privado"], ["cond-26.jpg", "Jardins e piscina do condomínio"], ["cond-28.jpg", "Piscina do condomínio"], ["cond-29.jpg", "Jardim com zona lounge"], ["cond-06.jpg", "Jardim privado"], ["cond-19.jpg", "Foto — Moradia em condomínio privado"], ["cond-07.jpg", "Foto — Moradia em condomínio privado"], ["cond-13.jpg", "Sala de estar"], ["cond-04.jpg", "Cozinha e zona de refeições"], ["cond-15.jpg", "Foto — Moradia em condomínio privado"], ["cond-14.jpg", "Foto — Moradia em condomínio privado"], ["cond-23.jpg", "Foto — Moradia em condomínio privado"], ["cond-25.jpg", "Foto — Moradia em condomínio privado"], ["cond-17.jpg", "Foto — Moradia em condomínio privado"], ["cond-21.jpg", "Foto — Moradia em condomínio privado"], ["cond-27.jpg", "Foto — Moradia em condomínio privado"], ["cond-16.jpg", "Foto — Moradia em condomínio privado"], ["cond-08.jpg", "Foto — Moradia em condomínio privado"], ["cond-22.jpg", "Foto — Moradia em condomínio privado"], ["cond-11.jpg", "Quarto"], ["cond-12.jpg", "Foto — Moradia em condomínio privado"], ["cond-24.jpg", "Foto — Moradia em condomínio privado"], ["cond-10.jpg", "Foto — Moradia em condomínio privado"], ["cond-03.jpg", "Foto — Moradia em condomínio privado"], ["cond-02.jpg", "Foto — Moradia em condomínio privado"], ["cond-05.jpg", "Foto — Moradia em condomínio privado"], ["cond-09.jpg", "Foto — Moradia em condomínio privado"], ["cond-18.jpg", "Foto — Moradia em condomínio privado"], ["cond-01.jpg", "Foto — Moradia em condomínio privado"]]}];
+  var lb = document.getElementById('lb'), im = document.getElementById('lb-img'), nm = document.getElementById('lb-name'),
+      ct = document.getElementById('lb-count'), ur = document.getElementById('lb-url'), th = document.getElementById('lb-thumbs');
+  var H = null, I = 0, last = null;
+  function show(i) {
+    var n = H.photos.length; I = (i + n) % n;
+    im.src = H.photos[I][0]; im.alt = H.photos[I][1]; ct.textContent = (I + 1) + ' / ' + n;
+    var bs = th.children; for (var k = 0; k < bs.length; k++) bs[k].className = k === I ? 'on' : '';
+    if (bs[I]) bs[I].scrollIntoView({ block: 'nearest', inline: 'center' });
+  }
+  function open(h) {
+    H = HOUSES[h]; nm.textContent = H.name; ur.href = H.url; th.innerHTML = '';
+    H.photos.forEach(function (p, j) {
+      var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Foto ' + (j + 1));
+      var t = document.createElement('img'); t.src = p[0]; t.alt = ''; t.loading = 'lazy'; b.appendChild(t);
+      b.addEventListener('click', function () { show(j); }); th.appendChild(b);
+    });
+    last = document.activeElement; lb.hidden = false; document.body.style.overflow = 'hidden'; show(0);
+    document.getElementById('lb-close').focus();
+  }
+  function close() { lb.hidden = true; document.body.style.overflow = ''; if (last) last.focus(); }
+  document.querySelectorAll('[data-house]').forEach(function (b) { b.addEventListener('click', function () { open(+b.getAttribute('data-house')); }); });
+  document.getElementById('lb-close').addEventListener('click', close);
+  document.getElementById('lb-prev').addEventListener('click', function () { show(I - 1); });
+  document.getElementById('lb-next').addEventListener('click', function () { show(I + 1); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') show(I - 1); else if (e.key === 'ArrowRight') show(I + 1);
+  });
+  var sx = null;
+  im.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+  im.addEventListener('touchend', function (e) { if (sx === null) return; var d = e.changedTouches[0].clientX - sx; if (Math.abs(d) > 40) show(I + (d < 0 ? 1 : -1)); sx = null; });
+})();
+
+</script>
+</body>
+</html>
