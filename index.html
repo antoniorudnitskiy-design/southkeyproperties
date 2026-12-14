@@ -11,7 +11,7 @@
 <meta property="og:description" content="Tratamos de tudo para que a sua casa renda mais. Peça a avaliação gratuita do seu imóvel.">
 <meta property="og:url" content="https://southkeyproperties.pt/">
 <meta property="og:image" content="https://southkeyproperties.pt/cond-28.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2310242F'/%3E%3Ccircle cx='8' cy='15' r='4' fill='none' stroke='%23F2A541' stroke-width='2'/%3E%3Cpath d='M11 12l9-9M16 7l3 3M14 9l2 2' fill='none' stroke='%23F2A541' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%2310242F'/%3E%3Cg transform='translate(10 4) scale(.9)'%3E%3Cpath d='M34 170 V84 L100 28 L166 84 M34 170 H178' fill='none' stroke='%23C8A83A' stroke-width='14'/%3E%3Ccircle cx='100' cy='108' r='19' fill='%23C8A83A'/%3E%3Cpath d='M91 116 H109 L114 152 H86 Z' fill='%23C8A83A'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -38,8 +38,8 @@ input,select,textarea,button{font:inherit}
 /* header */
 .site-header{background:#10242F;color:#F6F4EF;position:sticky;top:0;z-index:20}
 .site-header .wrap{padding-top:16px;padding-bottom:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#F6F4EF}
-.brand span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:#F6F4EF}
+.brand span{position:relative;top:-6px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}
 .brand em{font-style:normal;font-weight:500;color:#B8C4CA}
 .nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px;font-size:15px}
 .nav a{color:#F6F4EF;text-decoration:none}.nav a:hover{color:#F2A541}
@@ -65,7 +65,7 @@ input,select,textarea,button{font:inherit}
 .fstep[hidden]{display:none}
 .fstep p{margin:0;font-size:15px;color:#4A5A63}
 .row{display:flex;flex-wrap:wrap;gap:14px}.row>label{flex:1 1 150px}
-.eval label.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.eval label.f[hidden]{display:none}.eval label.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
 .eval input[type=text],.eval input[type=tel],.eval input[type=email],.eval select{padding:13px 14px;border:1px solid #C9C3B6;border-radius:10px;background:#fff;font-weight:400;font-size:15px;width:100%}
 .eval input:focus,.eval select:focus{outline:2px solid #0B6E6E;outline-offset:1px}
 .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#4A5A63}
@@ -75,7 +75,7 @@ input,select,textarea,button{font:inherit}
 /* stats */
 .stats{background:#fff;border-bottom:1px solid #E3DFD6}
 .stats .wrap{padding-top:36px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
-.stat{flex:1 1 200px;display:flex;flex-direction:column;gap:2px;font-size:15px;color:#4A5A63}
+.stat{flex:1 1 200px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;font-size:15px;color:#4A5A63}
 .stat .big{font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700;line-height:1.15;color:#10242F}
 section.sec{padding-top:64px;padding-bottom:32px}
 /* audience */
@@ -168,7 +168,7 @@ section.sec{padding-top:64px;padding-bottom:32px}
  .hero h1{font-size:38px}.h2,.band h2{font-size:30px}.about h2{font-size:28px}
  .hero .wrap{padding-top:40px;padding-bottom:56px}
  .about>div{padding:28px}.eval{padding:22px}
- .gal{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:150px!important}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:150px!important} .gal img{grid-column:auto!important;grid-row:auto!important} .gal img[style*="contain"]{grid-row:span 2!important} .galrow{flex-direction:column} .galrow img{width:100%!important;flex:none!important}
  .lb-main{padding:0 8px 12px}.lb-main .prev,.lb-main .next{top:auto;bottom:24px;transform:none}
  .nav{gap:12px;font-size:14px}
 }
@@ -179,7 +179,7 @@ section.sec{padding-top:64px;padding-bottom:32px}
 
 <header class="site-header">
 <div class="wrap">
-<a href="#topo" class="brand"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F2A541" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M16 7l3 3M14 9l2 2"></path></svg><span>SouthKey <em>Properties</em></span></a>
+<a href="#topo" class="brand"><svg width="38" height="38" viewBox="24 15 160 160" aria-hidden="true"><g fill="none" stroke="#C8A83A" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"><path d="M34 170 V84 L100 28 L166 84"></path><path d="M34 170 H178"></path></g><circle cx="100" cy="108" r="17" fill="#C8A83A"></circle><path d="M92.5 116 H107.5 L112 150 H88 Z" fill="#C8A83A"></path></svg><span>SouthKey <em>Properties</em></span></a>
 <nav class="nav" aria-label="Principal">
 <a href="#sobre">Sobre nós</a>
 <a href="#servicos">Serviços</a>
@@ -242,11 +242,13 @@ section.sec{padding-top:64px;padding-bottom:32px}
 <p>Conte-nos como é a sua casa. A avaliação é gratuita e sem compromisso.</p>
 <label class="f">Localização
 <select name="localizacao"><option>Albufeira</option><option>Santa Eulália / Oura</option><option>Olhos de Água</option><option>Galé / Guia</option><option>Outra zona do Algarve</option></select></label>
+<label class="f" id="outra-zona-wrap" hidden>Em que zona do Algarve fica o imóvel? *<input type="text" name="outra_zona" id="outra-zona" placeholder="Ex.: Vilamoura, Portimão, Lagos…"></label>
 <div class="row">
 <label class="f">Quartos<select name="quartos"><option value="T0">0 (T0)</option><option value="T1">1</option><option value="T2">2</option><option value="T3">3</option><option value="T4">4</option><option value="T5+">5 ou mais</option></select></label>
 <label class="f">Casas de banho<select name="casas_de_banho"><option>1</option><option>2</option><option>3</option><option>4 ou mais</option></select></label>
 </div>
 <label class="f">Piscina<select name="piscina"><option>Sem piscina</option><option>Piscina privada</option><option>Piscina partilhada</option></select></label>
+<label class="f">Tem licença de alojamento local?<select name="licenca_al"><option>Sim</option><option>Não</option></select></label>
 <button type="button" class="btn-dark" id="btn-next">Continuar →</button>
 </div>
 <div class="fstep" id="step2" hidden>
@@ -266,7 +268,7 @@ section.sec{padding-top:64px;padding-bottom:32px}
 </div>
 </section>
 
-<section class="stats"><div class="wrap"><div class="stat"><span class="big">4,93/5</span><span>média das avaliações no Airbnb</span></div><div class="stat"><span class="big">+130</span><span>avaliações de hóspedes</span></div><div class="stat"><span class="big">Superhost</span><span>estatuto no Airbnb</span></div><div class="stat"><span class="big">4 de 4</span><span>casas “Favorito dos hóspedes”</span></div></div></section>
+<section class="stats"><div class="wrap"><div class="stat"><span class="big">4,93/5</span><span>média das avaliações no Airbnb</span></div><div class="stat"><span class="big">+130</span><span>avaliações de hóspedes</span></div><div class="stat"><span class="big">Superhost</span><span>estatuto no Airbnb</span></div></div></section>
 
 <section class="sec wrap" style="padding-top:88px">
 <h2 class="h2" style="margin-bottom:32px">Para quem é a nossa gestão</h2>
@@ -284,29 +286,31 @@ section.sec{padding-top:64px;padding-bottom:32px}
 
 <section class="sec wrap" style="padding-bottom:8px">
 <div class="sec-head"><h2 class="h2" style="max-width:640px">Casas cuidadas ao pormenor</h2><p>Decoração, limpeza e conforto que os hóspedes notam e que se refletem nas avaliações.</p></div>
-<div class="gal" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 210px; gap: 10px">
-<img src="mp-26.jpg" alt="Piscina privada e jardim" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; grid-column: span 2; grid-row: span 2;">
-<img src="vista-mar-14.jpg" alt="Vista sobre a piscina e o mar" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
-<img src="cond-11.jpg" alt="Quarto decorado" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
-<img src="cond-13.jpg" alt="Sala de estar" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
-<img src="mp-06.jpg" alt="Quarto principal" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
-<img src="cond-17.jpg" alt="Casa de banho" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
-<img src="cond-15.jpg" alt="Zona de refeições" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
-<img src="cond-29.jpg" alt="Jardim com zona lounge" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
-<img src="m300-10.jpg" alt="Varanda com zona de estar" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; ">
+<div class="gal" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 182px; gap: 10px; grid-auto-flow: dense">
+<img src="vmn-01.jpg" alt="Quarto com decoração em tons escuros" style="width: 100%; height: 100%; object-fit: contain; display: block; border-radius: 12px; background: #F6F4EF; grid-column: 1; grid-row: 1 / span 2;">
+<img src="cond-13-galeria.jpg" alt="Sala de estar" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px;">
+<img src="cond-02.jpg" alt="Parede com lareira decorativa e estantes" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px;">
+<img src="vmn-06.jpg" alt="Sala de estar com cozinha aberta" style="width: 100%; height: 100%; object-fit: contain; display: block; border-radius: 12px; background: #F6F4EF; grid-column: 4; grid-row: 1 / span 2;">
+<img src="mp-06.jpg" alt="Quarto principal" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px;">
+<img src="cond-17.jpg" alt="Casa de banho" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px;">
+</div>
+<div class="galrow" style="display: flex; gap: 10px; margin-top: 10px">
+<img src="cond-26.jpg" alt="Jardins e piscina do condomínio" style="flex: 1.5 1 0; width: 0; display: block; height: auto; min-width: 0; border-radius: 12px;">
+<img src="cond-14.jpg" alt="Quarto com mesa de apoio dourada" style="flex: 1.5 1 0; width: 0; display: block; height: auto; min-width: 0; border-radius: 12px;">
+<img src="mp-26.jpg" alt="Piscina privada e jardim" style="flex: 1.3333 1 0; width: 0; display: block; height: auto; min-width: 0; border-radius: 12px;">
 </div>
 </section>
 
 <section id="casas" class="sec wrap">
 <div class="sec-head"><div><p class="eyebrow">Os nossos alojamentos</p><h2 class="h2">Casas que gerimos</h2></div><p>Moradias e apartamentos em Albufeira que os proprietários já nos confiaram.</p></div>
 <div class="homes"><article class="card home">
-<button type="button" class="home-img" data-house="0" aria-label="Ver as fotos: Apartamento Albufeira Vista Mar"><img src="vista-mar-12.jpg" alt="Varanda com vista para a piscina e o mar" loading="lazy"><span class="badge">16 fotos</span></button>
+<button type="button" class="home-img" data-house="0" aria-label="Ver as fotos: Apartamento Albufeira Vista Mar"><img src="vmn-01.jpg" alt="Quarto com decoração em tons escuros" loading="lazy"><span class="badge">21 fotos</span></button>
 <div class="home-body">
 <span class="kind">Apartamento</span>
 <h3>Apartamento Albufeira Vista Mar</h3>
 <span class="rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#E39A2D" aria-hidden="true"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"></path></svg>4,94 · 34 avaliações</span>
 <span class="muted">Albufeira · até 4 hóspedes</span>
-<div class="home-actions"><button type="button" class="btn-dark sm" data-house="0">Ver as 16 fotos</button><a href="https://www.airbnb.pt/rooms/1152113341028261301" target="_blank" rel="noopener">Ver no Airbnb →</a></div>
+<div class="home-actions"><button type="button" class="btn-dark sm" data-house="0">Ver as 21 fotos</button><a href="https://www.airbnb.pt/rooms/1152113341028261301" target="_blank" rel="noopener">Ver no Airbnb →</a></div>
 </div>
 </article><article class="card home">
 <button type="button" class="home-img" data-house="1" aria-label="Ver as fotos: Apartamento a 300 m da praia"><img src="m300-19.jpg" alt="Sala e zona de refeições do apartamento" loading="lazy"><span class="badge">25 fotos</span></button>
@@ -412,11 +416,14 @@ section.sec{padding-top:64px;padding-bottom:32px}
     stepL.textContent = 'Passo ' + n + ' de 2'; bar.style.width = n === 1 ? '50%' : '100%';
     var f = (n === 1 ? s1 : s2).querySelector('select, input'); if (f) f.focus();
   }
-  document.getElementById('btn-next').addEventListener('click', function () { go(2); });
+  var zSel = document.querySelector('select[name="localizacao"]'), zWrap = document.getElementById('outra-zona-wrap'), zIn = document.getElementById('outra-zona');
+  function syncZona() { var o = zSel.value === 'Outra zona do Algarve'; zWrap.hidden = !o; zIn.required = o; if (!o) zIn.value = ''; }
+  zSel.addEventListener('change', function () { syncZona(); if (!zWrap.hidden) zIn.focus(); }); syncZona();
+  document.getElementById('btn-next').addEventListener('click', function () { if (zIn.required && !zIn.value.trim()) { zIn.setCustomValidity('Indique a zona do Algarve.'); zIn.reportValidity(); zIn.setCustomValidity(''); return; } go(2); });
   document.getElementById('btn-back').addEventListener('click', function () { go(1); });
 
   // Galeria de fotos
-  var HOUSES = [{"name": "Apartamento Albufeira Vista Mar", "url": "https://www.airbnb.pt/rooms/1152113341028261301", "photos": [["vista-mar-16.jpg", "Quarto"], ["vista-mar-05.jpg", "Quarto com cama king"], ["vista-mar-09.jpg", "Sala de estar"], ["vista-mar-08.jpg", "Sala e zona de refeições"], ["vista-mar-15.jpg", "Sala de estar"], ["vista-mar-03.jpg", "Cozinha equipada"], ["vista-mar-13.jpg", "Entrada do apartamento"], ["vista-mar-07.jpg", "Casa de banho"], ["vista-mar-12.jpg", "Varanda com vista para a piscina e o mar"], ["vista-mar-14.jpg", "Vista da varanda sobre a piscina e o mar"], ["vista-mar-04.jpg", "Zona da piscina com relva"], ["vista-mar-01.jpg", "Piscina do edifício com vista para o mar"], ["vista-mar-02.jpg", "Piscina à noite com vista sobre Albufeira"], ["vista-mar-10.jpg", "Corredor do edifício"], ["vista-mar-06.jpg", "Acesso exterior ao edifício"], ["vista-mar-11.jpg", "Garagem com estacionamento gratuito"]]}, {"name": "Apartamento a 300 m da praia", "url": "https://www.airbnb.pt/rooms/1598803994306594779", "photos": [["m300-19.jpg", "Sala e zona de refeições"], ["m300-01.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-18.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-07.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-06.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-08.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-25.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-24.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-03.jpg", "Quarto"], ["m300-21.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-05.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-23.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-15.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-13.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-02.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-20.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-04.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-09.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-16.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-10.jpg", "Varanda com zona de estar"], ["m300-17.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-11.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-14.jpg", "Complexo com piscina e jardins"], ["m300-12.jpg", "Piscina do complexo, vista aérea"], ["m300-22.jpg", "Vista aérea da costa de Santa Eulália"]]}, {"name": "Moradia com piscina privada", "url": "https://www.airbnb.pt/rooms/1070076867808441659", "photos": [["mp-21.jpg", "Sala de estar"], ["mp-04.jpg", "Foto — Moradia com piscina privada"], ["mp-24.jpg", "Foto — Moradia com piscina privada"], ["mp-07.jpg", "Foto — Moradia com piscina privada"], ["mp-11.jpg", "Foto — Moradia com piscina privada"], ["mp-30.jpg", "Foto — Moradia com piscina privada"], ["mp-23.jpg", "Foto — Moradia com piscina privada"], ["mp-12.jpg", "Foto — Moradia com piscina privada"], ["mp-05.jpg", "Foto — Moradia com piscina privada"], ["mp-02.jpg", "Cozinha e zona de refeições"], ["mp-15.jpg", "Foto — Moradia com piscina privada"], ["mp-06.jpg", "Quarto principal"], ["mp-03.jpg", "Foto — Moradia com piscina privada"], ["mp-14.jpg", "Foto — Moradia com piscina privada"], ["mp-13.jpg", "Foto — Moradia com piscina privada"], ["mp-22.jpg", "Foto — Moradia com piscina privada"], ["mp-29.jpg", "Foto — Moradia com piscina privada"], ["mp-01.jpg", "Foto — Moradia com piscina privada"], ["mp-17.jpg", "Foto — Moradia com piscina privada"], ["mp-28.jpg", "Foto — Moradia com piscina privada"], ["mp-25.jpg", "Foto — Moradia com piscina privada"], ["mp-18.jpg", "Foto — Moradia com piscina privada"], ["mp-09.jpg", "Foto — Moradia com piscina privada"], ["mp-16.jpg", "Foto — Moradia com piscina privada"], ["mp-26.jpg", "Piscina privada e zona exterior"], ["mp-10.jpg", "Deck da piscina"], ["mp-19.jpg", "Piscina privada"], ["mp-08.jpg", "Foto — Moradia com piscina privada"], ["mp-27.jpg", "Foto — Moradia com piscina privada"], ["mp-20.jpg", "Jardim"]]}, {"name": "Moradia individual em condomínio privado", "url": "https://www.airbnb.pt/rooms/1687895097159502460", "photos": [["cond-20.jpg", "Foto — Moradia em condomínio privado"], ["cond-26.jpg", "Jardins e piscina do condomínio"], ["cond-28.jpg", "Piscina do condomínio"], ["cond-29.jpg", "Jardim com zona lounge"], ["cond-06.jpg", "Jardim privado"], ["cond-19.jpg", "Foto — Moradia em condomínio privado"], ["cond-07.jpg", "Foto — Moradia em condomínio privado"], ["cond-13.jpg", "Sala de estar"], ["cond-04.jpg", "Cozinha e zona de refeições"], ["cond-15.jpg", "Foto — Moradia em condomínio privado"], ["cond-14.jpg", "Foto — Moradia em condomínio privado"], ["cond-23.jpg", "Foto — Moradia em condomínio privado"], ["cond-25.jpg", "Foto — Moradia em condomínio privado"], ["cond-17.jpg", "Foto — Moradia em condomínio privado"], ["cond-21.jpg", "Foto — Moradia em condomínio privado"], ["cond-27.jpg", "Foto — Moradia em condomínio privado"], ["cond-16.jpg", "Foto — Moradia em condomínio privado"], ["cond-08.jpg", "Foto — Moradia em condomínio privado"], ["cond-22.jpg", "Foto — Moradia em condomínio privado"], ["cond-11.jpg", "Quarto"], ["cond-12.jpg", "Foto — Moradia em condomínio privado"], ["cond-24.jpg", "Foto — Moradia em condomínio privado"], ["cond-10.jpg", "Foto — Moradia em condomínio privado"], ["cond-03.jpg", "Foto — Moradia em condomínio privado"], ["cond-02.jpg", "Foto — Moradia em condomínio privado"], ["cond-05.jpg", "Foto — Moradia em condomínio privado"], ["cond-09.jpg", "Foto — Moradia em condomínio privado"], ["cond-18.jpg", "Foto — Moradia em condomínio privado"], ["cond-01.jpg", "Foto — Moradia em condomínio privado"]]}];
+  var HOUSES = [{"name": "Apartamento Albufeira Vista Mar", "url": "https://www.airbnb.pt/rooms/1152113341028261301", "photos": [["vmn-01.jpg", "Quarto com decoração em tons escuros"], ["vmn-02.jpg", "Quarto com cama de casal"], ["vmn-03.jpg", "Pormenor do quarto"], ["vmn-04.jpg", "Pormenor decorativo"], ["vmn-05.jpg", "Consola com espelho"], ["vmn-06.jpg", "Sala de estar"], ["vista-mar-03.jpg", "Cozinha equipada"], ["vmn-08.jpg", "Sala e zona de refeições"], ["vmn-09.jpg", "Zona de refeições"], ["vista-mar-07.jpg", "Casa de banho"], ["vmn-11.jpg", "Pormenor da casa de banho"], ["vista-mar-13.jpg", "Entrada do apartamento"], ["vista-mar-14.jpg", "Vista da varanda sobre a piscina e o mar"], ["vista-mar-12.jpg", "Varanda com vista para a piscina e o mar"], ["vmn-15.jpg", "Vista do quarto para a varanda e o mar"], ["vista-mar-02.jpg", "Piscina à noite com vista sobre Albufeira"], ["vista-mar-04.jpg", "Zona da piscina com relva"], ["vista-mar-01.jpg", "Piscina do edifício com vista para o mar"], ["vista-mar-10.jpg", "Corredor do edifício"], ["vista-mar-06.jpg", "Acesso exterior ao edifício"], ["vista-mar-11.jpg", "Garagem com estacionamento gratuito"]]}, {"name": "Apartamento a 300 m da praia", "url": "https://www.airbnb.pt/rooms/1598803994306594779", "photos": [["m300-19.jpg", "Sala e zona de refeições"], ["m300-01.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-18.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-07.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-06.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-08.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-25.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-24.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-03.jpg", "Quarto"], ["m300-21.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-05.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-23.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-15.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-13.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-02.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-20.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-04.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-09.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-16.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-10.jpg", "Varanda com zona de estar"], ["m300-17.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-11.jpg", "Foto — Apartamento a 300 m da praia"], ["m300-14.jpg", "Complexo com piscina e jardins"], ["m300-12.jpg", "Piscina do complexo, vista aérea"], ["m300-22.jpg", "Vista aérea da costa de Santa Eulália"]]}, {"name": "Moradia com piscina privada", "url": "https://www.airbnb.pt/rooms/1070076867808441659", "photos": [["mp-21.jpg", "Sala de estar"], ["mp-04.jpg", "Foto — Moradia com piscina privada"], ["mp-24.jpg", "Foto — Moradia com piscina privada"], ["mp-07.jpg", "Foto — Moradia com piscina privada"], ["mp-11.jpg", "Foto — Moradia com piscina privada"], ["mp-30.jpg", "Foto — Moradia com piscina privada"], ["mp-23.jpg", "Foto — Moradia com piscina privada"], ["mp-12.jpg", "Foto — Moradia com piscina privada"], ["mp-05.jpg", "Foto — Moradia com piscina privada"], ["mp-02.jpg", "Cozinha e zona de refeições"], ["mp-15.jpg", "Foto — Moradia com piscina privada"], ["mp-06.jpg", "Quarto principal"], ["mp-03.jpg", "Foto — Moradia com piscina privada"], ["mp-14.jpg", "Foto — Moradia com piscina privada"], ["mp-13.jpg", "Foto — Moradia com piscina privada"], ["mp-22.jpg", "Foto — Moradia com piscina privada"], ["mp-29.jpg", "Foto — Moradia com piscina privada"], ["mp-01.jpg", "Foto — Moradia com piscina privada"], ["mp-17.jpg", "Foto — Moradia com piscina privada"], ["mp-28.jpg", "Foto — Moradia com piscina privada"], ["mp-25.jpg", "Foto — Moradia com piscina privada"], ["mp-18.jpg", "Foto — Moradia com piscina privada"], ["mp-09.jpg", "Foto — Moradia com piscina privada"], ["mp-16.jpg", "Foto — Moradia com piscina privada"], ["mp-26.jpg", "Piscina privada e zona exterior"], ["mp-10.jpg", "Deck da piscina"], ["mp-19.jpg", "Piscina privada"], ["mp-08.jpg", "Foto — Moradia com piscina privada"], ["mp-27.jpg", "Foto — Moradia com piscina privada"], ["mp-20.jpg", "Jardim"]]}, {"name": "Moradia individual em condomínio privado", "url": "https://www.airbnb.pt/rooms/1687895097159502460", "photos": [["cond-20.jpg", "Foto — Moradia em condomínio privado"], ["cond-26.jpg", "Jardins e piscina do condomínio"], ["cond-28.jpg", "Piscina do condomínio"], ["cond-29.jpg", "Jardim com zona lounge"], ["cond-06.jpg", "Jardim privado"], ["cond-19.jpg", "Foto — Moradia em condomínio privado"], ["cond-07.jpg", "Foto — Moradia em condomínio privado"], ["cond-13.jpg", "Sala de estar"], ["cond-04.jpg", "Cozinha e zona de refeições"], ["cond-15.jpg", "Foto — Moradia em condomínio privado"], ["cond-14.jpg", "Foto — Moradia em condomínio privado"], ["cond-23.jpg", "Foto — Moradia em condomínio privado"], ["cond-25.jpg", "Foto — Moradia em condomínio privado"], ["cond-17.jpg", "Foto — Moradia em condomínio privado"], ["cond-21.jpg", "Foto — Moradia em condomínio privado"], ["cond-27.jpg", "Foto — Moradia em condomínio privado"], ["cond-16.jpg", "Foto — Moradia em condomínio privado"], ["cond-08.jpg", "Foto — Moradia em condomínio privado"], ["cond-22.jpg", "Foto — Moradia em condomínio privado"], ["cond-11.jpg", "Quarto"], ["cond-12.jpg", "Foto — Moradia em condomínio privado"], ["cond-24.jpg", "Foto — Moradia em condomínio privado"], ["cond-10.jpg", "Foto — Moradia em condomínio privado"], ["cond-03.jpg", "Foto — Moradia em condomínio privado"], ["cond-02.jpg", "Foto — Moradia em condomínio privado"], ["cond-05.jpg", "Foto — Moradia em condomínio privado"], ["cond-09.jpg", "Foto — Moradia em condomínio privado"], ["cond-18.jpg", "Foto — Moradia em condomínio privado"], ["cond-01.jpg", "Foto — Moradia em condomínio privado"]]}];
   var lb = document.getElementById('lb'), im = document.getElementById('lb-img'), nm = document.getElementById('lb-name'),
       ct = document.getElementById('lb-count'), ur = document.getElementById('lb-url'), th = document.getElementById('lb-thumbs');
   var H = null, I = 0, last = null;
