@@ -168,11 +168,52 @@ section.sec{padding-top:64px;padding-bottom:32px}
  .hero h1{font-size:38px}.h2,.band h2{font-size:30px}.about h2{font-size:28px}
  .hero .wrap{padding-top:40px;padding-bottom:56px}
  .about>div{padding:28px}.eval{padding:22px}
- .gal{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:150px!important} .gal img{grid-column:auto!important;grid-row:auto!important} .gal img[style*="contain"]{grid-row:span 2!important} .galrow{flex-direction:column} .galrow img{width:100%!important;flex:none!important}
  .lb-main{padding:0 8px 12px}.lb-main .prev,.lb-main .next{top:auto;bottom:24px;transform:none}
  .nav{gap:12px;font-size:14px}
 }
 
+.menu-btn{display:none}
+.swipe-hint{display:none;margin:0 0 10px;font-size:13px;color:#4A5A63}
+@media (max-width:760px){
+ .site-header .wrap{padding-top:12px;padding-bottom:12px;flex-wrap:wrap;gap:0}
+ .brand svg{width:32px;height:32px}.brand span{font-size:18px;top:-5px}
+ .menu-btn{display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:10px;background:none;border:1px solid #3A5260;border-radius:10px;cursor:pointer}
+ .menu-btn span{display:block;height:2px;background:#F6F4EF;border-radius:2px;transition:transform .2s,opacity .2s}
+ .site-header.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ .site-header.open .menu-btn span:nth-child(2){opacity:0}
+ .site-header.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ .nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding:10px 0 6px;font-size:17px}
+ .site-header.open .nav{display:flex}
+ .nav a{padding:13px 2px;border-bottom:1px solid #22394A}
+ .nav a.cta{margin-top:12px;text-align:center;border-bottom:0;padding:14px}
+ .hero h1{font-size:34px;line-height:1.1}
+ .hero-text{gap:18px;padding-top:0}.hero-text p.lead{font-size:17px}
+ .hero-pts{font-size:15px;gap:10px}.hero-pts li{align-items:flex-start}.hero-pts svg{flex:0 0 auto;margin-top:2px}
+ .hero .wrap{gap:32px}
+ .eval-head h2{font-size:21px}
+ .stats .wrap{flex-wrap:nowrap;gap:8px;padding-top:22px;padding-bottom:22px}
+ .stat{flex:1 1 0;min-width:0;font-size:12px;line-height:1.3}.stat .big{font-size:22px}
+ section.sec{padding-top:48px;padding-bottom:20px}
+ .aud>div{padding:24px}.aud h3{font-size:21px}
+ .grid-svc{grid-template-columns:1fr;gap:10px}
+ .svc{display:grid;grid-template-columns:40px 1fr;column-gap:14px;row-gap:2px;padding:16px 18px;align-items:start}
+ .svc .ico{grid-row:span 2;width:40px;height:40px}.svc h3{font-size:16px;margin:0}.svc p{font-size:14px}
+ .sec-head{margin-bottom:16px}.sec-head p{font-size:15px}
+ .gal,.galrow{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;gap:10px!important;margin-left:-24px;margin-right:-24px;padding:0 24px 6px;scrollbar-width:none}
+ .gal::-webkit-scrollbar,.galrow::-webkit-scrollbar{display:none}
+ .gal img,.galrow img{flex:0 0 auto!important;height:300px!important;width:auto!important;max-width:none;object-fit:cover!important;background:none!important;scroll-snap-align:start;grid-column:auto!important;grid-row:auto!important}
+ .galrow{margin-top:10px!important}
+ .swipe-hint{display:block!important}
+ .reviews{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;margin-left:-24px;margin-right:-24px;padding:0 24px 8px;scrollbar-width:none}
+ .reviews::-webkit-scrollbar{display:none}
+ .review{flex:0 0 84%;scroll-snap-align:start;padding:20px}
+ .faq summary{padding:16px 18px;font-size:16px}.faq p{padding:0 18px 16px}
+ .chip{padding:9px 16px;font-size:15px}
+ .band .wrap{padding-top:56px;padding-bottom:56px;gap:28px}
+ .band .btn-acc,.band .btn-ghost{width:100%;text-align:center;box-sizing:border-box}
+ .foot .cols{padding-top:40px;gap:28px}
+ .wa{width:52px;height:52px;right:14px;bottom:14px}
+}
 </style>
 </head>
 <body>
@@ -180,7 +221,8 @@ section.sec{padding-top:64px;padding-bottom:32px}
 <header class="site-header">
 <div class="wrap">
 <a href="#topo" class="brand"><svg width="38" height="38" viewBox="24 15 160 160" aria-hidden="true"><g fill="none" stroke="#C8A83A" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"><path d="M34 170 V84 L100 28 L166 84"></path><path d="M34 170 H178"></path></g><circle cx="100" cy="108" r="17" fill="#C8A83A"></circle><path d="M92.5 116 H107.5 L112 150 H88 Z" fill="#C8A83A"></path></svg><span>SouthKey <em>Properties</em></span></a>
-<nav class="nav" aria-label="Principal">
+<button type="button" class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<nav class="nav" id="menu" aria-label="Principal">
 <a href="#sobre">Sobre nós</a>
 <a href="#servicos">Serviços</a>
 <a href="#casas">Os nossos alojamentos</a>
@@ -286,6 +328,7 @@ section.sec{padding-top:64px;padding-bottom:32px}
 
 <section class="sec wrap" style="padding-bottom:8px">
 <div class="sec-head"><h2 class="h2" style="max-width:640px">Casas cuidadas ao pormenor</h2><p>Decoração, limpeza e conforto que os hóspedes notam e que se refletem nas avaliações.</p></div>
+<p class="swipe-hint">Deslize para o lado para ver mais fotos →</p>
 <div class="gal" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 182px; gap: 10px; grid-auto-flow: dense">
 <img src="vmn-01.jpg" alt="Quarto com decoração em tons escuros" style="width: 100%; height: 100%; object-fit: contain; display: block; border-radius: 12px; background: #F6F4EF; grid-column: 1; grid-row: 1 / span 2;">
 <img src="cond-13-galeria.jpg" alt="Sala de estar" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px;">
@@ -362,6 +405,7 @@ section.sec{padding-top:64px;padding-bottom:32px}
 
 <section class="sec wrap" style="padding-bottom:64px">
 <div class="sec-head"><h2 class="h2">O que dizem os hóspedes</h2><p style="max-width:none"><strong style="color:#10242F">4,93/5</strong> no Airbnb · mais de 130 avaliações · traduzidas para português</p></div>
+<p class="swipe-hint">Deslize para o lado para ler mais →</p>
 <div class="reviews"><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“De longe, o melhor espaço da Airbnb que já vi. Moderno, limpo e num ambiente tranquilo e elegante. Estava tudo perfeito, e a comunicação com o António foi perfeita!”</blockquote><figcaption><strong>Viviane, Bruxelas · julho 2026</strong><span>Moradia em condomínio privado</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“A casa está lindamente decorada, é moderna, luxuosa e totalmente equipada. Tudo parece novo e está tratado ao pormenor.”</blockquote><figcaption><strong>Shayenne · outubro 2026</strong><span>Moradia em condomínio privado</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“Este espaço é deslumbrante! Tão bem decorado, com uma atenção ao pormenor sem igual e impecavelmente limpo. A zona da piscina é perfeita e muito privada.”</blockquote><figcaption><strong>Christopher · outubro 2026</strong><span>Moradia com piscina privada</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“O António foi um anfitrião excelente e muito atencioso. Foram sem dúvida as melhores férias que já tivemos: a moradia é extraordinária e os restaurantes que ele nos recomendou eram ótimos.”</blockquote><figcaption><strong>Neil · novembro 2026</strong><span>Moradia com piscina privada</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“Estadia fantástica para uma família de seis, com espaço de sobra para todos. A casa estava impecável e as fotos não lhe fazem justiça. O António foi muito honesto, prestável e rápido a responder — um anfitrião maravilhoso.”</blockquote><figcaption><strong>Rafal · setembro 2026</strong><span>Moradia em condomínio privado</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“Adorámos a casa: puro luxo e muito bem mobilada. Foram as férias em família mais relaxantes que já tivemos.”</blockquote><figcaption><strong>Vanessa · agosto 2026</strong><span>Moradia com piscina privada</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“O espaço era muito bom, limpo, confortável e tal como descrito. O António foi um anfitrião muito simpático, disponível e, acima de tudo, muito rápido a responder às nossas mensagens.”</blockquote><figcaption><strong>Charles · agosto 2026</strong><span>Apartamento Vista Mar</span></figcaption></figure><figure class="card review"><span class="stars" aria-label="5 estrelas">★★★★★</span><blockquote>“Ficámos com a minha mulher e os nossos dois filhos pequenos e sentimo-nos logo em casa. Os quartos são de bom tamanho e fica a uma curta caminhada das lojas, dos restaurantes e da praia. O António ajudou-nos em todas as dúvidas.”</blockquote><figcaption><strong>Richmond · dezembro 2026</strong><span>Apartamento a 300 m da praia</span></figcaption></figure></div>
 </section>
 
@@ -407,6 +451,9 @@ section.sec{padding-top:64px;padding-bottom:32px}
 
 <script>
 (function () {
+  var hdr = document.querySelector('.site-header'), mb = document.getElementById('menu-btn');
+  mb.addEventListener('click', function () { var o = hdr.classList.toggle('open'); mb.setAttribute('aria-expanded', o); mb.setAttribute('aria-label', o ? 'Fechar menu' : 'Abrir menu'); });
+  document.querySelectorAll('#menu a').forEach(function (a) { a.addEventListener('click', function () { hdr.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }); });
   // Formulário em 2 passos
   var s1 = document.getElementById('step1'), s2 = document.getElementById('step2');
   var title = document.getElementById('eval-title'), stepL = document.getElementById('eval-step'), bar = document.getElementById('eval-bar');
