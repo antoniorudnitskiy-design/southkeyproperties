@@ -111,8 +111,8 @@ section.sec{padding-top:64px;padding-bottom:32px}
 .home-actions a{font-weight:600;font-size:14px}
 /* about */
 .about{overflow:hidden;display:flex;flex-wrap:wrap;border-radius:20px}
-.about>img{flex:1 1 380px;min-width:0;min-height:360px;object-fit:cover;display:block}
-.about>div{flex:1 1 460px;min-width:0;padding:44px;display:flex;flex-direction:column;gap:16px}
+.about>img{flex:0 0 40%;min-width:0;min-height:360px;object-fit:cover;display:block;contain:size}
+.about>div{flex:1 1 0;min-width:0;padding:44px;display:flex;flex-direction:column;gap:16px}
 .about h2{font-size:36px;line-height:1.1}.about p{margin:0;font-size:16px;color:#4A5A63}
 .about .btn-dark{align-self:flex-start;margin-top:6px;padding:14px 22px}
 /* steps */
@@ -170,7 +170,7 @@ section.sec{padding-top:64px;padding-bottom:32px}
 @media (max-width:760px){
  .hero h1{font-size:38px}.h2,.band h2{font-size:30px}.about h2{font-size:28px}
  .hero .wrap{padding-top:40px;padding-bottom:56px}
- .about>div{padding:28px}.eval{padding:22px}
+ .about>div{padding:28px} .about>img{flex:0 0 100%;height:auto;aspect-ratio:1085/1440;min-height:0;contain:none}.eval{padding:22px}
  .lb-main{padding:0 8px 12px}.lb-main .prev,.lb-main .next{top:auto;bottom:24px;transform:none}
  .nav{gap:12px;font-size:14px}
 }
@@ -327,6 +327,22 @@ section.sec{padding-top:64px;padding-bottom:32px}
 
 <section class="stats"><div class="wrap"><div class="stat"><span class="big">4,93/5</span><span>média das avaliações no Airbnb</span></div><div class="stat"><span class="big">+130</span><span>avaliações de hóspedes</span></div><div class="stat"><span class="big">Superhost</span><span>estatuto no Airbnb</span></div></div></section>
 
+<section id="sobre" class="sec wrap" style="padding-bottom:64px">
+<div class="card about">
+<img src="antonio-sem-vela.jpg" alt="António, fundador da SouthKey Properties" loading="lazy" style="object-position:center top">
+<div>
+<p class="eyebrow" style="margin:0">Sobre mim</p>
+<h2>Olá, sou o António.</h2>
+<p>Sempre vivi em Albufeira. Fui para Inglaterra estudar Gestão de Empresas, onde me licenciei ao fim de três anos. Durante esse tempo quis pôr em prática o que estava a aprender, num projeto de que gostasse a sério.</p>
+<p>Como conheço bem o Algarve, percebi que a gestão de alojamento local era uma grande oportunidade numa região com um potencial enorme. Consegui conciliar os estudos com esse trabalho e, ainda durante o curso, quatro proprietários confiaram-me as suas casas. Cheguei a Superhost no Airbnb, com uma média de 4,93 em mais de 130 avaliações.</p>
+<p>Agora que terminei os estudos, dedico-me a tempo inteiro à SouthKey Properties e estou à procura de novas casas com grande potencial.</p>
+<p><strong style="color:#10242F">Porque trabalhar comigo?</strong> Escolho com cuidado as casas com que trabalho, para que cada uma tenha toda a atenção que merece. Acompanho pessoalmente cada detalhe, do anúncio aos hóspedes e ao estado da casa, e fala sempre diretamente comigo.</p>
+<p style="font-style:italic;color:#10242F;margin-top:4px">António — fundador da SouthKey Properties</p>
+<a href="#avaliar" class="btn-dark">Falar connosco</a>
+</div>
+</div>
+</section>
+
 <section class="sec wrap" style="padding-top:88px">
 <h2 class="h2" style="margin-bottom:32px">Para quem é a nossa gestão</h2>
 <div class="aud">
@@ -400,18 +416,6 @@ section.sec{padding-top:64px;padding-bottom:32px}
 </article></div>
 </section>
 
-<section id="sobre" class="sec wrap" style="padding-bottom:64px">
-<div class="card about">
-<img src="cond-07.jpg" alt="Sala de estar aberta para o jardim, numa moradia gerida pela SouthKey" loading="lazy">
-<div>
-<p class="eyebrow" style="margin:0">Sobre nós</p>
-<h2>Uma equipa local, a cuidar de cada casa como se fosse nossa</h2>
-<p>A SouthKey Properties nasceu em Albufeira, da experiência do António como anfitrião no Airbnb. Em 3 anos de hospedagem chegou a Superhost, com uma média de 4,93 em mais de 130 avaliações.</p>
-<p>Hoje pomos essa experiência ao serviço de outros proprietários: anúncios cuidados, hóspedes bem recebidos e casas bem tratadas. Falamos português, inglês, russo e ucraniano.</p>
-<a href="#avaliar" class="btn-dark">Falar connosco</a>
-</div>
-</div>
-</section>
 
 <section id="como-funciona" class="sec wrap" style="padding-bottom:64px">
 <h2 class="h2" style="margin-bottom:40px">Como funciona</h2>
